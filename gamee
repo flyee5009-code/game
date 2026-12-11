@@ -1,0 +1,78 @@
+import random
+player1 = 0
+player2 = 0
+player1win = 0
+player2win = 0
+
+input("Press Enter to start game")
+
+for i in range (1):
+    player1+= random.randint(1,6)
+    print("Player 1 points:",  player1)
+for i in range (1):
+    player2+= random.randint(1,6)
+    print("Player 2 points:",  player2)
+if player1>player2:
+    print("Player win")
+    player1win +=1
+elif player2>player1:
+    print("Bot win")
+    player2win +=1
+else:
+    print("Draw")
+
+input("Press Enter to continue game")
+
+for i in range (1):
+    player1+= random.randint(1,6)
+    print("Player 1 points:",  player1)
+for i in range (1):
+    player2+= random.randint(1,6)
+    print("Player 2 points:",  player2)
+if player1>player2:
+    print("Player win")
+    player1win +=1
+elif player2>player1:
+    print("Bot win")
+    player2win +=1
+else:
+    print("Draw")
+
+input("Press Enter to start game")
+
+for i in range (1):
+    player1+= random.randint(1,6)
+    print("Player 1 points:",  player1)
+for i in range (1):
+    player2+= random.randint(1,6)
+    print("Player 2 points:",  player2)
+if player1>player2:
+    print("Player win")
+    player1win +=1
+elif player2>player1:
+    print("Bot win")
+    player2win +=1
+else:
+    print("Draw")
+
+input("Press Enter to continue game")
+
+for i in range (1):
+    player1+= random.randint(1,6)
+    print("Player 1 points:",  player1)
+for i in range (1):
+    player2+= random.randint(1,6)
+    print("Player 2 points:",  player2)
+if player1>player2:
+    print("Player win")
+    player1win +=1
+elif player2>player1:
+    print("Bot win")
+    player2win +=1
+else:
+    print("Draw")
+
+if player1win>player2win:
+    print("Player win the game!")
+else:
+    print("Bot win the game!")
